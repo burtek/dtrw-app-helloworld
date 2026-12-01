@@ -39,14 +39,14 @@
     "node": "26.14.0",
     "runtime": {
       "name": "node",
-      "version": "26.12.0",
+      "version": "26.14.0",
       "onFail": "error"
     }
   },
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.14.0",
+      "version": "^26.12.0",
       "onFail": "warn"
     }
   }
