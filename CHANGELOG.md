@@ -2,6 +2,46 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.10.0](https://github.com/burtek/dtrw-app-helloworld/compare/v2.9.0...v2.10.0) (2026-12-01)
+
+
+### Features
+
+* **deps:** update node.js to v26.14.0 ([#220](https://github.com/burtek/dtrw-app-helloworld/issues/220)) ([328f806](https://github.com/burtek/dtrw-app-helloworld/commit/328f806edc120cbda655faeef9827b6af89720a9))
+* **docker:** update nginx docker tag to v1.31.10 ([#210](https://github.com/burtek/dtrw-app-helloworld/issues/210)) ([4cb4873](https://github.com/burtek/dtrw-app-helloworld/commit/4cb48735d8ea71f4f51d2ff419ce11f8a4948016))
+
+
+### Bug Fixes
+
+* **deps:** update dependency better-sqlite3 to v13.2.0 ([#203](https://github.com/burtek/dtrw-app-helloworld/issues/203)) ([beba78e](https://github.com/burtek/dtrw-app-helloworld/commit/beba78eca2b050cfbdb7a531109cd1a48abd4219))
+
+
+### Miscellaneous Chores
+
+* **deps:** bump brace-expansion from 1.1.18 to 1.1.22 ([#208](https://github.com/burtek/dtrw-app-helloworld/issues/208)) ([b1eeb8c](https://github.com/burtek/dtrw-app-helloworld/commit/b1eeb8cc7dfa5f83d5ceb7419c830cfc4b881ff2))
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#219](https://github.com/burtek/dtrw-app-helloworld/issues/219)) ([93140ce](https://github.com/burtek/dtrw-app-helloworld/commit/93140cee6cba3a60b4a465c4572565611cf8d08e))
+* **deps:** bump fast-xml-parser from 5.10.1 to 5.12.1 ([#199](https://github.com/burtek/dtrw-app-helloworld/issues/199)) ([469745a](https://github.com/burtek/dtrw-app-helloworld/commit/469745a59e3c7e4cb1a517b74bb43ba098766272))
+* **deps:** update commitlint monorepo to v21.3.0 ([#217](https://github.com/burtek/dtrw-app-helloworld/issues/217)) ([bba5eb0](https://github.com/burtek/dtrw-app-helloworld/commit/bba5eb048c4dad283a0967012c71511837269ec6))
+* **deps:** update dependency @dtrw/eslint-config to ~7.2.0 ([#218](https://github.com/burtek/dtrw-app-helloworld/issues/218)) ([cfb5d65](https://github.com/burtek/dtrw-app-helloworld/commit/cfb5d65248a8b213b47483ef214285cfd7e6cd1e))
+* **deps:** update dependency @playwright/test to v1.65.1 ([#202](https://github.com/burtek/dtrw-app-helloworld/issues/202)) ([45b0d75](https://github.com/burtek/dtrw-app-helloworld/commit/45b0d75e92372d9b1550a195539f0868ef6d43d7))
+* **deps:** update dependency @testing-library/jest-dom to v8 ([#205](https://github.com/burtek/dtrw-app-helloworld/issues/205)) ([55afdd1](https://github.com/burtek/dtrw-app-helloworld/commit/55afdd1345e6bedf4ad4493d61e69a9088510ffd))
+* **deps:** update dependency @types/node to v26.6.11 ([#212](https://github.com/burtek/dtrw-app-helloworld/issues/212)) ([633f360](https://github.com/burtek/dtrw-app-helloworld/commit/633f360e5291ae9c343588dbb06191203ea667a2))
+* **deps:** update dependency @types/node to v26.6.6 ([#190](https://github.com/burtek/dtrw-app-helloworld/issues/190)) ([09406a4](https://github.com/burtek/dtrw-app-helloworld/commit/09406a4383b2080dc322a7dd7fbb4e9f60793488))
+* **deps:** update dependency @types/react to v19.3.3 ([#213](https://github.com/burtek/dtrw-app-helloworld/issues/213)) ([399ebb1](https://github.com/burtek/dtrw-app-helloworld/commit/399ebb1249af36a7a19aaa2676fe1310eba83ce3))
+* **deps:** update dependency @types/validator to v13.15.11 ([#215](https://github.com/burtek/dtrw-app-helloworld/issues/215)) ([a2d1718](https://github.com/burtek/dtrw-app-helloworld/commit/a2d1718a37982100bf672bc399b8f298206e29f4))
+* **deps:** update dependency @vitejs/plugin-react to v6.3.0 ([#193](https://github.com/burtek/dtrw-app-helloworld/issues/193)) ([dbf875c](https://github.com/burtek/dtrw-app-helloworld/commit/dbf875c7c581519ac54e50673500c43eced7db27))
+* **deps:** update dependency eslint to v10.15.0 ([#192](https://github.com/burtek/dtrw-app-helloworld/issues/192)) ([46be34d](https://github.com/burtek/dtrw-app-helloworld/commit/46be34d121bdf1bdb9142c399f57ea4237b80888))
+* **deps:** update dependency eslint to v10.16.0 ([#216](https://github.com/burtek/dtrw-app-helloworld/issues/216)) ([c7fde33](https://github.com/burtek/dtrw-app-helloworld/commit/c7fde33044c2805d2081097c797c29a7a6fb7b92))
+* **deps:** update dependency jsdom to v31 ([#206](https://github.com/burtek/dtrw-app-helloworld/issues/206)) ([23ce1d2](https://github.com/burtek/dtrw-app-helloworld/commit/23ce1d25d6fff60c7693a80438ed3ccc7856efe1))
+* **deps:** update dependency rimraf to v6.1.4 ([#196](https://github.com/burtek/dtrw-app-helloworld/issues/196)) ([b591eca](https://github.com/burtek/dtrw-app-helloworld/commit/b591ecaa773847e18c617fe23bccfa16727b8b74))
+* **deps:** update dependency vitest to v5.1.1 ([#195](https://github.com/burtek/dtrw-app-helloworld/issues/195)) ([9848cc4](https://github.com/burtek/dtrw-app-helloworld/commit/9848cc40463cd2619eba6f94a4f5a38904438eb8))
+* **deps:** update dependency vitest to v5.1.2 ([#214](https://github.com/burtek/dtrw-app-helloworld/issues/214)) ([daad775](https://github.com/burtek/dtrw-app-helloworld/commit/daad775a341951a37b53e3cc2d1a740e333819d7))
+* **deps:** update fast-uri and js-yaml ([#207](https://github.com/burtek/dtrw-app-helloworld/issues/207)) ([5ff2b7a](https://github.com/burtek/dtrw-app-helloworld/commit/5ff2b7aa40e38432b824faebb02ccab86e404dfa))
+* **deps:** update pnpm to v12.25.1 ([#211](https://github.com/burtek/dtrw-app-helloworld/issues/211)) ([075f664](https://github.com/burtek/dtrw-app-helloworld/commit/075f6642d2e504900c41156265cbc82bd06704e5))
+* **deps:** update vite to v8.4.0 and tsdown to v0.23.7 ([#221](https://github.com/burtek/dtrw-app-helloworld/issues/221)) ([4c4eaaf](https://github.com/burtek/dtrw-app-helloworld/commit/4c4eaaf89ffedf8818c7db8714045c8165492e2a))
+* remove .versionrc.mjs configuration file ([9804ac6](https://github.com/burtek/dtrw-app-helloworld/commit/9804ac6212033df858bda2ed12c4f92e9aefb755))
+* update README, remove unused dependency ([#209](https://github.com/burtek/dtrw-app-helloworld/issues/209)) ([06768c9](https://github.com/burtek/dtrw-app-helloworld/commit/06768c926b567aab5dce4fc05e357b31d7c58330))
+
 ## [2.9.0](https://github.com/burtek/dtrw-app-helloworld/compare/v2.8.1...v2.9.0) (2026-11-18)
 
 
