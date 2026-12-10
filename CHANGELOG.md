@@ -2,6 +2,31 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.11.0](https://github.com/burtek/dtrw-app-helloworld/compare/v2.10.0...v2.11.0) (2026-12-10)
+
+
+### Features
+
+* **deps:** update node.js to v26.15.0 ([2f10756](https://github.com/burtek/dtrw-app-helloworld/commit/2f1075680ae8558ad3976443e819947f5121c045))
+* **docker:** update nginx docker tag to v1.31.11 ([#228](https://github.com/burtek/dtrw-app-helloworld/issues/228)) ([15193fd](https://github.com/burtek/dtrw-app-helloworld/commit/15193fde4a5f1ec5505a03f7167630fb8b03869f))
+
+
+### Bug Fixes
+
+* node runtime versions in package.json ([55d505a](https://github.com/burtek/dtrw-app-helloworld/commit/55d505a9f3fc96d946ffc0aac5850cf42232f2e9))
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency @playwright/test to v1.65.2 ([#223](https://github.com/burtek/dtrw-app-helloworld/issues/223)) ([745404e](https://github.com/burtek/dtrw-app-helloworld/commit/745404e159a576cc2768d72504f4de57a4b328ca))
+* **deps:** update dependency @types/node to v26.6.12 ([#230](https://github.com/burtek/dtrw-app-helloworld/issues/230)) ([02cf703](https://github.com/burtek/dtrw-app-helloworld/commit/02cf703d586f48c9feaee2e064ba35dd5233116b))
+* **deps:** update dependency @vitejs/plugin-react to v6.3.1 ([#224](https://github.com/burtek/dtrw-app-helloworld/issues/224)) ([6b03f7c](https://github.com/burtek/dtrw-app-helloworld/commit/6b03f7c6d0566a041900a917dd5d3d955226a001))
+* **deps:** update dependency js-yaml to v5.5.1 ([#226](https://github.com/burtek/dtrw-app-helloworld/issues/226)) ([47e6c2e](https://github.com/burtek/dtrw-app-helloworld/commit/47e6c2ebb1571e98de49d25210cb7bd788ee54f8))
+* **deps:** update dependency js-yaml to v5.6.0 ([#229](https://github.com/burtek/dtrw-app-helloworld/issues/229)) ([9e8667b](https://github.com/burtek/dtrw-app-helloworld/commit/9e8667b59fbd0ee8d499946616562d31d55b64b3))
+* **deps:** update dependency jsdom to v31.1.0 ([#231](https://github.com/burtek/dtrw-app-helloworld/issues/231)) ([562e10c](https://github.com/burtek/dtrw-app-helloworld/commit/562e10ccc6d0566141291dc7ce50d19461150d11))
+* **deps:** update pnpm to v12.28.0 ([#225](https://github.com/burtek/dtrw-app-helloworld/issues/225)) ([7c3b12b](https://github.com/burtek/dtrw-app-helloworld/commit/7c3b12baaa2a74aff569904f258079dcad681bf4))
+* **deps:** update vite and tsdown ([eb64422](https://github.com/burtek/dtrw-app-helloworld/commit/eb6442216d3c80233f9ee57fdd81fad7aa8d1c84))
+
 ## [2.10.0](https://github.com/burtek/dtrw-app-helloworld/compare/v2.9.0...v2.10.0) (2026-12-01)
 
 
