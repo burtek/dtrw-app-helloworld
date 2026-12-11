@@ -2,6 +2,21 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.11.1](https://github.com/burtek/dtrw-app-helloworld/compare/v2.11.0...v2.11.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update dependency fastify to v5.12.9 ([#235](https://github.com/burtek/dtrw-app-helloworld/issues/235)) ([8cc9be8](https://github.com/burtek/dtrw-app-helloworld/commit/8cc9be89b715d111a170c8dc640b637023d5a4cb))
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency @playwright/test to v1.66.0 ([#232](https://github.com/burtek/dtrw-app-helloworld/issues/232)) ([413f8e1](https://github.com/burtek/dtrw-app-helloworld/commit/413f8e19ffa8e9aaf3129121ad49dd15a07e94e1))
+* **deps:** update dependency eslint to v10.17.0 ([#237](https://github.com/burtek/dtrw-app-helloworld/issues/237)) ([5cb8f51](https://github.com/burtek/dtrw-app-helloworld/commit/5cb8f518e3e31dd53f00026c2d0693c2ceefc3af))
+* **deps:** update dependency jsdom to v31.2.0 ([#233](https://github.com/burtek/dtrw-app-helloworld/issues/233)) ([52e8cbe](https://github.com/burtek/dtrw-app-helloworld/commit/52e8cbee574ca9f481f76f610d98e1ab030a85c6))
+* **deps:** update pnpm to v12.29.0 ([#234](https://github.com/burtek/dtrw-app-helloworld/issues/234)) ([02ab42e](https://github.com/burtek/dtrw-app-helloworld/commit/02ab42e5b89c47bbce444b63f8e225a9aa114ef5))
+
 ## [2.11.0](https://github.com/burtek/dtrw-app-helloworld/compare/v2.10.0...v2.11.0) (2026-12-10)
 
 
