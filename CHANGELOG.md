@@ -2,6 +2,27 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.11.2](https://github.com/burtek/dtrw-app-helloworld/compare/v2.11.1...v2.11.2) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update dependency fastify to v5.12.10 ([#244](https://github.com/burtek/dtrw-app-helloworld/issues/244)) ([8b52678](https://github.com/burtek/dtrw-app-helloworld/commit/8b5267811030db7a014749ef7d53f83ae3046b01))
+
+
+### Miscellaneous Chores
+
+* **deps:** update building toolset ([#242](https://github.com/burtek/dtrw-app-helloworld/issues/242)) ([a28d4a9](https://github.com/burtek/dtrw-app-helloworld/commit/a28d4a9adba7df2e7b0be5ddcc96f7813a9decdf))
+* **deps:** update dependency @types/react to v19.3.4 ([#243](https://github.com/burtek/dtrw-app-helloworld/issues/243)) ([b1cec1f](https://github.com/burtek/dtrw-app-helloworld/commit/b1cec1fd1269eaa27a705db325847608a8a4db8f))
+* **deps:** update dependency jsdom to v31.3.0 ([#240](https://github.com/burtek/dtrw-app-helloworld/issues/240)) ([2ba14e1](https://github.com/burtek/dtrw-app-helloworld/commit/2ba14e1f367d08d8c4704b91fe42d7111d97739f))
+* **deps:** update dependency rimraf to v6.1.5 ([#238](https://github.com/burtek/dtrw-app-helloworld/issues/238)) ([c518e05](https://github.com/burtek/dtrw-app-helloworld/commit/c518e05b9bcf33281a2b9db3920e50b6d9362c86))
+* **deps:** update dependency tsx to v4.23.16 ([#239](https://github.com/burtek/dtrw-app-helloworld/issues/239)) ([e1fb512](https://github.com/burtek/dtrw-app-helloworld/commit/e1fb512f14989bbdd59cb1bb48305224a9ffa35e))
+
+
+### Continuous Integration
+
+* update renovate config ([956bf09](https://github.com/burtek/dtrw-app-helloworld/commit/956bf099f0e8b7c13af20bd29d1e01140862c57d))
+
 ## [2.11.1](https://github.com/burtek/dtrw-app-helloworld/compare/v2.11.0...v2.11.1) (2026-12-11)
 
 
