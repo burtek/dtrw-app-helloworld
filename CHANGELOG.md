@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.11.4](https://github.com/burtek/dtrw-app-helloworld/compare/v2.11.3...v2.11.4) (2026-12-18)
+
+
+### Miscellaneous Chores
+
+* update pnpm and eslint config ([6d982b7](https://github.com/burtek/dtrw-app-helloworld/commit/6d982b758117fd144a33557b38281f7fb6cba849))
+
 ## [2.11.3](https://github.com/burtek/dtrw-app-helloworld/compare/v2.11.2...v2.11.3) (2026-12-18)
 
 
