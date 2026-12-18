@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.12.0](https://github.com/burtek/dtrw-app-helloworld/compare/v2.11.4...v2.12.0) (2026-12-18)
+
+
+### Features
+
+* upgrade to generator 1.6.1 ([03b25e3](https://github.com/burtek/dtrw-app-helloworld/commit/03b25e354c6d3f231f044d2a3195464ba00fd619))
+
+
+### Continuous Integration
+
+* fix workflow ([6350ec4](https://github.com/burtek/dtrw-app-helloworld/commit/6350ec40f2a464138e95de9b8a849d22e06fb38d))
+
 ## [2.11.4](https://github.com/burtek/dtrw-app-helloworld/compare/v2.11.3...v2.11.4) (2026-12-18)
 
 
