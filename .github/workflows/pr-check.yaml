@@ -1,4 +1,4 @@
-name: Pull request checks
+: Pull request checks
 
 on:
   pull_request:
@@ -6,6 +6,7 @@ on:
 
 permissions:
   contents: read
+  pull-requests: write
 
 jobs:
   run-checks:
@@ -47,7 +48,6 @@ jobs:
           for f in /tmp/images/*.tar; do
             docker load -i "$f"
           done
-
       - id: create-apps-network
         name: Create external apps network
         run: docker network create apps || true
@@ -60,45 +60,36 @@ jobs:
         name: Ensure containers stay healthy for 30s
         run: |
           set -eu
-
-          services="frontend backend backend-sqlite"
-
+          services="$(docker compose config --services)"
           for i in $(seq 1 6); do
             echo "Check $i/6"
-
             for svc in $services; do
               cid="$(docker compose ps -q "$svc")"
               if [ -z "$cid" ]; then
                 echo "Service $svc has no container id"
                 exit 1
               fi
-
               running="$(docker inspect -f '{{.State.Running}}' "$cid")"
               restart_count="$(docker inspect -f '{{.RestartCount}}' "$cid")"
               health_status="$(docker inspect -f '{{if .State.Health}}{{.State.Health.Status}}{{else}}none{{end}}' "$cid")"
-
               if [ "$running" != "true" ]; then
                 echo "Service $svc is not running"
                 docker logs "$cid" || true
                 exit 1
               fi
-
               if [ "$restart_count" -gt 0 ]; then
                 echo "Service $svc restarted ($restart_count)"
                 docker logs "$cid" || true
                 exit 1
               fi
-
               if [ "$health_status" = "unhealthy" ]; then
                 echo "Service $svc is unhealthy"
                 docker logs "$cid" || true
                 exit 1
               fi
             done
-
             sleep 5
           done
-
       - id: dump-logs-on-failure
         if: failure()
         name: Dump compose logs
@@ -123,7 +114,7 @@ jobs:
       - id: setup-node
         name: Setup node with pnpm
         uses: ./.github/actions/setup-pnpm
-        
+
       - id: run-commitlint
         name: Lint all commit messages in PR
         env:
@@ -131,5 +122,4 @@ jobs:
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
           set -eu
-
           pnpm commitlint --from "${BASE_SHA}" --to "${HEAD_SHA}"

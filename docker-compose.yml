@@ -1,27 +1,15 @@
 services:
-  frontend:
-    image: ghcr.io/burtek/dtrw-app-helloworld/frontend:${VERSION_TAG}
-    container_name: helloworld_frontend
-    restart: unless-stopped
-    environment:
-      API1_URL: http://helloworld_backend:4000
-      API2_URL: http://helloworld_backend-sqlite:4000
-    networks:
-      - default
-      - apps
-
   backend:
     image: ghcr.io/burtek/dtrw-app-helloworld/backend:${VERSION_TAG}
     container_name: helloworld_backend
     environment:
       PORT: 4000
     env_file:
-      - path: .backend.env
+      - path: .helloworld.env
         required: false
     restart: unless-stopped
     networks:
       - default
-
   backend-sqlite:
     image: ghcr.io/burtek/dtrw-app-helloworld/backend-sqlite:${VERSION_TAG}
     container_name: helloworld_backend-sqlite
@@ -29,14 +17,22 @@ services:
       PORT: 4000
       DB_FILE_NAME: /data/sqlite.db
     env_file:
-      - path: .backend-sqlite.env
+      - path: .helloworld.env
         required: false
     volumes:
       - ./sqlite-data:/data
     restart: unless-stopped
     networks:
       - default
-
+  frontend:
+    image: ghcr.io/burtek/dtrw-app-helloworld/frontend:${VERSION_TAG}
+    container_name: helloworld_frontend
+    environment:
+      API_URL: http://helloworld_backend:4000
+    restart: unless-stopped
+    networks:
+      - default
+      - apps
 networks:
   default:
     internal: true

@@ -3,11 +3,11 @@
   "private": true,
   "version": "2.11.4",
   "type": "module",
+  "author": "Bartosz <burtekdotryw@gmail.com>",
   "scripts": {
     "dev": "vite --clearScreen false",
     "prebuild": "tsc",
     "build": "vite build",
-    "assemble": "cp -r dist .assembled",
     "typecheck": "tsc",
     "lint": "eslint .",
     "preview": "vite preview",
@@ -32,5 +32,9 @@
     "typescript": "catalog:",
     "vite": "catalog:",
     "vitest": "catalog:"
+  },
+  "create-dtrw-app": {
+    "generatorVersion": "1.6.1",
+    "templateUsed": "reactjs"
   }
 }

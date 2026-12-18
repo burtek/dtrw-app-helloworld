@@ -106,7 +106,7 @@ jobs:
           push: true
           labels: |
             org.opencontainers.image.title=${{ steps.package-name.outputs.package-name }}
-            org.opencontainers.image.description=Helloworld app - ${{ steps.package-name.outputs.package-name }}
+            org.opencontainers.image.description={{ capitalizeFirstLetter shortName }} app - ${{ steps.package-name.outputs.package-name }}
             org.opencontainers.image.source=https://github.com/${{ github.repository }}/tree/master/${{ matrix.path }}
             org.opencontainers.image.url=https://github.com/${{ github.repository }}
             org.opencontainers.image.version=${{ inputs.version }}
@@ -114,11 +114,11 @@ jobs:
             org.opencontainers.image.created=${{ steps.meta.outputs.created }}
             org.opencontainers.image.licenses=MIT
             ovh.dtrw.sms.managed=true
-            ovh.dtrw.sms.project.name=helloworld
-            ovh.dtrw.sms.project.description=Helloworld
-            ovh.dtrw.sms.project.slug=helloworld
+            ovh.dtrw.sms.project.name={{ shortName }}
+            ovh.dtrw.sms.project.description={{ capitalizeFirstLetter shortName }}
+            ovh.dtrw.sms.project.slug={{ shortName }}
             ovh.dtrw.sms.project.app.name=${{ steps.package-name.outputs.package-name }}
-            ovh.dtrw.sms.project.app.slug=helloworld-${{ steps.package-name.outputs.package-name }}
+            ovh.dtrw.sms.project.app.slug={{ shortName }}-${{ steps.package-name.outputs.package-name }}
           tags: |
             ghcr.io/${{ github.repository }}/${{ steps.package-name.outputs.package-name }}:${{ inputs.ref }}
             ghcr.io/${{ github.repository }}/${{ steps.package-name.outputs.package-name }}:${{ inputs.version }}

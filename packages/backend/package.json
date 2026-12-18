@@ -2,7 +2,7 @@
   "name": "backend",
   "version": "2.11.4",
   "description": "",
-  "author": "",
+  "author": "Bartosz <burtekdotryw@gmail.com>",
   "private": true,
   "license": "UNLICENSED",
   "type": "module",
@@ -16,7 +16,9 @@
     "typecheck": "tsc",
     "lint": "eslint .",
     "test": "cross-env NODE_ENV=test vitest run",
-    "test:watch": "cross-env NODE_ENV=test vitest watch"
+    "test:watch": "cross-env NODE_ENV=test vitest watch",
+    "test:coverage": "cross-env NODE_ENV=test vitest run --coverage",
+    "test:coverage:ci": "cross-env NODE_ENV=test vitest run --coverage --config vitest.config.ci.mts"
   },
   "dependencies": {
     "@dtrw/fastify-shared": "^1.0.3",
@@ -46,5 +48,9 @@
   "files": [
     "dist",
     "package.json"
-  ]
+  ],
+  "create-dtrw-app": {
+    "generatorVersion": "1.6.1",
+    "templateUsed": "nodejs"
+  }
 }

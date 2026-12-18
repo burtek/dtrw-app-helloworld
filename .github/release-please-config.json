@@ -27,6 +27,5 @@
         { "type": "test", "section": "Tests" },
         { "type": "build", "section": "Build System" },
         { "type": "ci", "section": "Continuous Integration"  }
-    ],
-    "bootstrap-sha": "deeb2002d6b0851348f646cce607f6ddbdf66e54"
+    ]
 }

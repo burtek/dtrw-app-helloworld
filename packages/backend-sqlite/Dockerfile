@@ -28,6 +28,7 @@ RUN pnpm assemble
 FROM node:26.15.1-alpine AS runtime
 
 ARG COMMIT_SHA=dev
+
 ENV COMMIT_SHA=$COMMIT_SHA NODE_ENV=production DB_MIGRATIONS_FOLDER=/app/drizzle
 
 WORKDIR /app

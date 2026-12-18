@@ -1,8 +1,9 @@
 import type { FastifyPluginCallback } from 'fastify';
 import type { ZodTypeProvider } from 'fastify-type-provider-zod';
 
-import { Asset, getAssetText } from '../assets/index.js';
 import { routeFp } from '../helpers/route-plugin.js';
+
+import { meta as helloWorldServiceMeta } from './helloworld.service.js';
 
 
 const helloWorldController: FastifyPluginCallback = (instance, options, done) => {
@@ -10,10 +11,17 @@ const helloWorldController: FastifyPluginCallback = (instance, options, done) =>
 
     f.get(
         '/',
-        async () => (await getAssetText(Asset.HELLO)).trim()
+        async () => {
+            const hello = await f.helloWorldService.getFileContents();
+
+            return hello.trim();
+        }
     );
 
     done();
 };
 
-export default routeFp(helloWorldController);
+export default routeFp(helloWorldController, {
+    dependencies: [helloWorldServiceMeta.name],
+    decorators: { fastify: [helloWorldServiceMeta.decorator] }
+});
