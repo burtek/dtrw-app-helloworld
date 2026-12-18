@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.11.3](https://github.com/burtek/dtrw-app-helloworld/compare/v2.11.2...v2.11.3) (2026-12-18)
+
+
+### Bug Fixes
+
+* **docker:** update node.js to v26.15.1 ([#247](https://github.com/burtek/dtrw-app-helloworld/issues/247)) ([8264723](https://github.com/burtek/dtrw-app-helloworld/commit/8264723bad9412396ac6b742c89893380803d8b5))
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency @playwright/test to v1.66.1 ([#249](https://github.com/burtek/dtrw-app-helloworld/issues/249)) ([415d0f9](https://github.com/burtek/dtrw-app-helloworld/commit/415d0f9d98f5d29d07d76c920eaac8f0b9d615c7))
+
 ## [2.11.2](https://github.com/burtek/dtrw-app-helloworld/compare/v2.11.1...v2.11.2) (2026-12-17)
 
 
