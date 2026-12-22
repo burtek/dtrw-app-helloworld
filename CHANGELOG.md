@@ -2,6 +2,37 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.12.0](https://github.com/burtek/dtrw-app-helloworld/compare/v2.11.4...v2.12.0) (2026-12-22)
+
+
+### Features
+
+* upgrade to generator 1.6.1 ([03b25e3](https://github.com/burtek/dtrw-app-helloworld/commit/03b25e354c6d3f231f044d2a3195464ba00fd619))
+
+
+### Bug Fixes
+
+* coverage collection ([50116ed](https://github.com/burtek/dtrw-app-helloworld/commit/50116ed214af8639109127a8f50d6224a59fb451))
+* docker compose config env variables post migration ([36317fb](https://github.com/burtek/dtrw-app-helloworld/commit/36317fb1a3bbf4215ee5cdd666257413ea43ee84))
+
+
+### Miscellaneous Chores
+
+* **deps:** update building toolset ([#255](https://github.com/burtek/dtrw-app-helloworld/issues/255)) ([1cc3c0d](https://github.com/burtek/dtrw-app-helloworld/commit/1cc3c0d804dc2b82421c90f9dbd0c62a2074dd16))
+* **deps:** update dependency @vitejs/plugin-react to v6.4.0 ([#257](https://github.com/burtek/dtrw-app-helloworld/issues/257)) ([ba438ce](https://github.com/burtek/dtrw-app-helloworld/commit/ba438cedf6fa542771200a3f8aba928f7a4e1815))
+* **deps:** update dependency js-yaml to v5.6.1 ([#254](https://github.com/burtek/dtrw-app-helloworld/issues/254)) ([596fd3e](https://github.com/burtek/dtrw-app-helloworld/commit/596fd3e1dea0266ce4de54d36821809217619eee))
+* **deps:** update dependency rimraf to v6.1.6 ([#256](https://github.com/burtek/dtrw-app-helloworld/issues/256)) ([a2d2196](https://github.com/burtek/dtrw-app-helloworld/commit/a2d2196246c8f4965c22291cb4f8239b92e8dc00))
+
+
+### Tests
+
+* increase coverage ([19a9aff](https://github.com/burtek/dtrw-app-helloworld/commit/19a9aff8da66777dd976abc1f252447d1a94528c))
+
+
+### Continuous Integration
+
+* fix workflow ([6350ec4](https://github.com/burtek/dtrw-app-helloworld/commit/6350ec40f2a464138e95de9b8a849d22e06fb38d))
+
 ## [2.11.4](https://github.com/burtek/dtrw-app-helloworld/compare/v2.11.3...v2.11.4) (2026-12-18)
 
 
