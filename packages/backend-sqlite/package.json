@@ -1,6 +1,6 @@
 {
   "name": "backend-sqlite",
-  "version": "2.11.4",
+  "version": "2.12.0",
   "description": "",
   "author": "Bartosz <burtekdotryw@gmail.com>",
   "private": true,
