@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.12.1](https://github.com/burtek/dtrw-app-helloworld/compare/v2.12.0...v2.12.1) (2026-12-24)
+
+
+### Miscellaneous Chores
+
+* **deps:** update building toolset ([#259](https://github.com/burtek/dtrw-app-helloworld/issues/259)) ([165c115](https://github.com/burtek/dtrw-app-helloworld/commit/165c115a3bdfe3ccccc3b6b9d30f2e3ddec039cb))
+* **deps:** update dependency @dtrw/create-dtrw-app to v1.6.2 ([#258](https://github.com/burtek/dtrw-app-helloworld/issues/258)) ([10f4c95](https://github.com/burtek/dtrw-app-helloworld/commit/10f4c954c31edd353ddeb21b339fec49b7e6e8bb))
+
 ## [2.12.0](https://github.com/burtek/dtrw-app-helloworld/compare/v2.11.4...v2.12.0) (2026-12-22)
 
 
