@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.12.2](https://github.com/burtek/dtrw-app-helloworld/compare/v2.12.1...v2.12.2) (2026-12-26)
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency tsdown to v0.23.13 ([#262](https://github.com/burtek/dtrw-app-helloworld/issues/262)) ([1db1517](https://github.com/burtek/dtrw-app-helloworld/commit/1db151795280d63691e81fa4599807ef3b290bdd))
+* **deps:** update pnpm to v12.31.0 ([#261](https://github.com/burtek/dtrw-app-helloworld/issues/261)) ([af9e94a](https://github.com/burtek/dtrw-app-helloworld/commit/af9e94ad75d245bd956faf3b8bebca3a53e82c79))
+
 ## [2.12.1](https://github.com/burtek/dtrw-app-helloworld/compare/v2.12.0...v2.12.1) (2026-12-24)
 
 
