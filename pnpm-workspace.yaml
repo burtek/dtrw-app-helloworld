@@ -6,23 +6,16 @@ catalog: #only tollings, no runtime deps here
   "@types/node": ^26.6.1
   cross-env: "^10.1.0"
   eslint: ^10.7.0
-  nodemon: ^3.1.14
   tsdown: ^0.23.0
   tsx: ^4.23.1
   typescript: ^6.0.3
   vite: ^8.3.0
   vitest: ^5.0.0
 allowBuilds:
-  better-sqlite3: true
-  core-js: true
   esbuild: true
   unrs-resolver: true
 injectWorkspacePackages: true
 permissions:
-  "@parcel/watcher":
-    build: true
-  "@reduxjs/toolkit":
-    skills: true
   drizzle-kit:
     skills: true
   tsdown:
