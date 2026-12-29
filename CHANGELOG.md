@@ -2,6 +2,30 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.12.2](https://github.com/burtek/dtrw-app-helloworld/compare/v2.12.1...v2.12.2) (2026-12-29)
+
+
+### Bug Fixes
+
+* pin drizzle to rc6 version, remove unused nodemon ([1901f9c](https://github.com/burtek/dtrw-app-helloworld/commit/1901f9cfb860c87e139e50008c662ea63fafb95d))
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency @dtrw/eslint-config to ~8.1.0 ([#270](https://github.com/burtek/dtrw-app-helloworld/issues/270)) ([5222e8a](https://github.com/burtek/dtrw-app-helloworld/commit/5222e8a517b01abaf86f2826f9f72f6f67b94883))
+* **deps:** update dependency @dtrw/eslint-config to v8.0.1 ([#264](https://github.com/burtek/dtrw-app-helloworld/issues/264)) ([619075b](https://github.com/burtek/dtrw-app-helloworld/commit/619075b30393ac66b7b825882c46d40aa5878d3c))
+* **deps:** update dependency js-yaml to v5.6.2 ([#266](https://github.com/burtek/dtrw-app-helloworld/issues/266)) ([c997ceb](https://github.com/burtek/dtrw-app-helloworld/commit/c997ceb51d8015985242b20a41b9829e90cc7f01))
+* **deps:** update dependency rimraf to v6.1.7 ([#267](https://github.com/burtek/dtrw-app-helloworld/issues/267)) ([13cfc71](https://github.com/burtek/dtrw-app-helloworld/commit/13cfc71b3f02e57a667946cdb6f81b49b8ea73b9))
+* **deps:** update dependency tsdown to v0.23.13 ([#262](https://github.com/burtek/dtrw-app-helloworld/issues/262)) ([1db1517](https://github.com/burtek/dtrw-app-helloworld/commit/1db151795280d63691e81fa4599807ef3b290bdd))
+* **deps:** update dependency tsx to v4.23.17 ([#268](https://github.com/burtek/dtrw-app-helloworld/issues/268)) ([8325767](https://github.com/burtek/dtrw-app-helloworld/commit/8325767e45cf650afff31f9e5c559cff3054a28f))
+* **deps:** update dependency tsx to v4.23.18 ([#269](https://github.com/burtek/dtrw-app-helloworld/issues/269)) ([0eaac21](https://github.com/burtek/dtrw-app-helloworld/commit/0eaac21426efc622434a86773715ee09687855a1))
+* **deps:** update pnpm to v12.31.0 ([#261](https://github.com/burtek/dtrw-app-helloworld/issues/261)) ([af9e94a](https://github.com/burtek/dtrw-app-helloworld/commit/af9e94ad75d245bd956faf3b8bebca3a53e82c79))
+
+
+### Continuous Integration
+
+* assign release pr ([b8e1cab](https://github.com/burtek/dtrw-app-helloworld/commit/b8e1cab0f7a4639be4375132fea177f140448aec))
+
 ## [2.12.1](https://github.com/burtek/dtrw-app-helloworld/compare/v2.12.0...v2.12.1) (2026-12-24)
 
 
